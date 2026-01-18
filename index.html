@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD APP</title>
+<link rel="stylesheet" href="./public/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="main">
+        <h1>School Management System</h1>
+    </div>
+    <div class="container" id="container">
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="text" id="fullName" placeholder="Enter Full Name">
+        <input type="number" id="class" placeholder="Enter Class">
+        <input type="number" id="age" placeholder="Enter Age">
+        <input type="text" id="email" placeholder="Enter Email">
+        
+    
+    <div class="gender">
+
+            <label>Male
+                <input type="radio" id="male" value="Male" name="gender">
+            </label>
+            <label>
+                Female
+                <input type="radio" id="female" value="Female" name="gender">
+            </label>
+        </div>
+        <button onclick="add()">Add Student</button>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <div class="heding">
+        <div class="serchs">
+            <div class="inpits">
+                <input type="text" id="search" placeholder="Search Here....">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+            <select id="opt">
+                <option value="">Filter</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="All">All</option>
+            </select>
+        </div>
+    </div>
+    <div id="result">
+
+    </div>
+
+    <div id="showStudent">
+
+    </div>
+    
+    <div id="error">
+        <h1>Please Enter Value</h1>
+        <button id="close">Close Popup</button>
+    </div>
+    <script src="./public/app.js"></script>
+</body>
+</html>

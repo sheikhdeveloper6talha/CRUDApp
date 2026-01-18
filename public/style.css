@@ -1,0 +1,372 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scrollbar-width:thin;
+font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    display: grid;
+position: relative;
+scroll-behavior: smooth;
+background: #25262b;
+}
+.main{
+    margin: 25px;
+    text-align: center;
+    display: flex;
+min-width: 80%;
+background: #333;    
+}
+.main h1{
+    font-size: 3em;
+position: relative;
+    overflow: hidden;
+    padding: 10px;
+    color: #fff;
+    padding: 10px;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    min-width:  80%;
+    margin: 10px auto;
+    gap: 5px;
+    padding: 20px;
+    position: relative;
+    /* overflow: hidden; */
+min-height: auto;
+}
+.container::after{
+    content: '';
+    top: 140%;
+    left: 10%;
+    background: #c5c5c5;
+    width: 80%;
+    height: 2px;
+    position: absolute;
+    border-radius: 10px;
+}
+.container input{
+    padding: 15px;
+outline: none;
+border: none;
+border: 1px solid #333;
+border-radius: 5px;
+min-width: 100%;
+color: #333;
+min-width: 30%;
+-webkit-box-sizing: border-box;
+ box-sizing: border-box;
+}
+.container button{
+    padding: 20px;
+    min-width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+border: none;
+outline: none;
+font-weight: 900;
+background: rgb(35, 125, 161);
+border-radius: 5px;
+color: #fff;
+}
+.container .gender{
+    display: flex;
+min-width: 20%;
+justify-content: center;
+align-items: center;
+
+}
+.container .gender label{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    color: #fff;
+    font-weight: 800;
+}
+#result{
+
+    display: flex;
+    flex-wrap: wrap;
+margin: 10px;
+gap: 10px;
+justify-content: center;
+margin-top: 80px;
+min-width: 80%;
+}
+#result > div{
+    display: flex;
+    gap: 10px;
+    padding: 10px;    
+    color: #333;
+    min-width: 20%;
+    background: #fff;
+border-radius: 5px;
+min-height: 400px;
+justify-content: center;
+align-items: center;
+z-index: 1;
+flex-direction: column;
+transition: all 0.9s ease-in-out;
+}
+
+@media (max-width : 450px) {
+    body{
+        overflow: auto;
+    }
+.heding{
+    transform: translateY(50%);
+    
+}
+.heding .serchs {
+    display: flex;
+    flex-wrap: wrap;
+    min-width: 100%;
+}
+.heding .serchs .inpits , .heding .serchs #opt{
+    min-width: 100%;
+} 
+    #result > div{
+        min-width: 100%;
+    }
+    .container input{
+        min-width: 100%;
+    }
+.container .gender{
+    display: flex;
+min-width: 100%;
+/* justify-content: center; */
+align-items: center;
+padding: 10px;
+gap: 30px;
+}
+.container .gender label {
+    display: flex;
+
+    color: #fff;
+    font-weight: 800;
+}
+ .container button{
+    min-width: 100%;
+ }
+}
+
+
+#result button{
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+border: none;
+outline: none;
+font-weight: 900;
+background: rgb(107, 156, 235);
+border-radius: 5px;
+color: #fff;
+    font-weight: 800;
+width: 100%;
+height: 40px;
+}
+#result .images{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-around;
+}
+#result .images img{    
+width: 100px;
+height: 100px;
+object-fit: cover;
+border-radius: 50%;
+}
+#result .content{
+    height: 80%;
+display: flex;
+flex-direction: column;
+padding: 20px;
+gap: 10px;
+}
+#showStudent{
+    display: flex;
+    background: transparent;
+    width: 80%;
+    margin: 0px auto;
+    background: #171616;
+
+}
+#showStudent div{
+    display: flex;
+    flex-direction: column;
+  position: absolute;
+top: 0%;
+left: 0%;
+background: #fff;
+transform: translate(-40% - 30%);
+box-shadow: 0px 0px 5px rgba(0, 0, 0 , 0.5);
+min-height: 100vh;
+z-index: 12;
+justify-content: center;
+align-items: center;
+width: 100%;
+gap: 20px;
+padding: 20px;
+color: #333;
+margin: 0px auto;
+}
+#showStudent button{
+    padding: 10px;
+    width: 50%;
+    font-weight: 800;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    background: rgb(35, 128, 195);
+    color: #fff;
+}
+.heding{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+min-width: 80%;
+}
+.heding .serchs{
+    display: flex;
+    width: 100%;
+    margin: 10px;
+    padding: 10px;
+    gap: 20px;
+}
+.serchs .inpits {
+    min-width: 30%;
+    position: relative;
+    overflow: hidden;
+}
+.serchs .inpits .fa-magnifying-glass{
+    top: 18px;
+    left: 2px;
+    color: lightgrey;
+    font-size: 1.1em;
+    position: absolute;
+}
+.heding #opt{
+    outline: none;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+padding: 10px;
+background: #171616;
+width: 10%;
+}
+.heding .serchs input{
+    width: 100%;
+    padding: 25px;
+    outline: none;
+    border: none;
+    height: 40px;
+    border: 1px solid lightgrey;
+    border-radius: 5px;
+    -webkit-box-sizing: border-box;
+ box-sizing: border-box;    
+}
+.heding > h1{
+    padding: 10px;
+    position: relative;
+    overflow: hidden;
+}
+.heding > h1::after{
+    content: '';
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    position: absolute;
+    background: #333;
+    border-radius: 5px;
+}
+#result .btn{
+    display: flex;
+justify-content: space-around;
+align-items: center;
+min-width: 100%;
+
+gap: 10px;
+}
+#result .btn button:nth-child(2){
+    background: rgb(213, 32, 32);
+    width: 100%;
+}
+#result .btn button:nth-child(3){
+    background: rgb(7, 179, 79);
+    width: 100%;
+}
+
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+#error {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    background: #333;
+    color: #fff;
+    padding: 2rem;  
+    width: 90%; 
+    max-width: 500px; 
+    min-height: 120px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    border-radius: 8px;
+    text-align: center;
+
+    opacity: 0;
+    display: none;
+    transition: all 0.5s ease-in-out;
+    z-index: 1000; 
+}
+
+#error button {
+    margin-top: 1rem;
+    padding: 0.7rem 1rem;
+    width: 100%;
+    font-weight: 700;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    background: rgb(182, 101, 101);
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#error button:hover {
+    background: rgb(220, 80, 80);
+}
+
+@media screen and (max-width: 400px) {
+    #error {
+        padding: 1rem;
+        font-size: 0.9rem;
+    }
+
+    #error button {
+        padding: 0.6rem;
+    }
+}
